@@ -30,8 +30,8 @@ Tourists are the normal people who want to explore the city and would like to hi
     * review a guide based the experience they had with them
 
 ## Domain Objects
-  * **Place** - <br/>
-      A list of the places will be fetched from Foursquare's API for a particular city along with the images, description, ratings for each place
+  * **City** - <br/>
+      A list of the city will be made available for search to the tourists
   
   * **Booking** - <br/>
       A tourist can create multiple booking with multiple guides for a city and a guide can accept a booking based on the availability
@@ -55,8 +55,8 @@ Tourists are the normal people who want to explore the city and would like to hi
 
 ## User Relations With Domain Objects
 * **Admin** - <br/>
-  * can view all the reviews by tourists and guides
-  * can view all the bookings by all the tourists
+  * can view all the reviews & bookings by tourists and guides
+  * can add a new city for search 
 
 * **Guide** - <br/>
   * can sign up as an expert for places inside a city
