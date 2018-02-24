@@ -69,5 +69,22 @@ Tourists are the normal people who want to explore the city and would like to hi
   * can make multiple bookings with multiple guides for a city view
 
 ## Object Relations With Other Domain Objects
+* **Places** - <br/>
+  * Places have reviews but they are fetched from the API not from the application users
+  * Each place can have multiple guides
+
+* **Booking** - <br/>
+  * Booking can be made for a visit to a place by a tourist
+  * Booking (Guide) can be reviewed after it has been completed i.e after the visit date
+
+* **Review** - <br/>
+  * Each place in a city will have a review fetched from API
+  * Reviews will be given to the bookings (guides) after the visit date
 
 ## API Description and Use
+* *[Foursquare Places API](https://developer.foursquare.com/docs/api/venues/explore)*
+* *[Foursqaure Details API](https://developer.foursquare.com/docs/api/venues/details)*
+
+When a user searches for popular places in a city. Foursquare's ```venue explore``` API is used to fetch the places and their data for a particular city. The response from this API endpoint is parsed and a list of popular places is shown to the user. When a user clicks one of the place, Foursquare's ```venue details``` API is called with the ID of that location and further details like place reviews and photos etc. are retrieved. 
+
+
