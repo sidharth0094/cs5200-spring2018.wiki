@@ -1,4 +1,5 @@
 # Discover
+Discover is an application that connects tourists to the local guides in a city. Tourists can browse the popular places in a city being anonymous and then if desired, can make a book request for a guide to make their tour memorable. Discover also allows the guides to register for a particular city and then accept the booking requests based on their availability. After the tour gets completed, both the parties are given a chance to review each other which help the future guides and tourists in making decisions whether to make or accept a booking. Discover uses Foursqaure API to get popular places for a particular city. 
 
 ## Problem Statement
 When you are new to a city or visit a city as tourist. You always want to know about the popular places to explore. Also, sometimes it's great to have someone guide you throughout the new place. But it's hard to find a reliable guide or trust someone to make your experience at a place memorable. Tourists often fall prey to the guides working illegally and end up either paying more money or experiencing their worst dream.
