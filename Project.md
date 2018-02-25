@@ -30,8 +30,8 @@ Tourists are the normal people who want to explore the city and would like to hi
     * review a guide based the experience they had with them
 
 ## Domain Objects
-  * **City** - <br/>
-      A list of the city will be made available for search to the tourists
+  * **Place** - <br/>
+      A list of the places will be made available using API for a particular city searched by tourist
   
   * **Booking** - <br/>
       A tourist can create multiple booking with multiple guides for a city and a guide can accept a booking based on the availability
@@ -56,30 +56,30 @@ Tourists are the normal people who want to explore the city and would like to hi
 
 ## User Relations With Domain Objects
 * **Admin** - <br/>
-  * can view all the reviews & bookings by tourists and guides
-  * can add a new city for search 
+  * can view all the reviews by tourists and guides
+  * can view all the bookings by tourists
 
 * **Guide** - <br/>
-  * can sign up as an expert for places inside a city
+  * can sign up as an expert for all places inside a city
   * can create reviews (for tourists)
   * can accept a booking made by a user based on availability
 
 * **Tourist** - <br/>
   * can create reviews (for guides)
   * can search/browse for places in a city
-  * can make multiple bookings with multiple guides for a city view
+  * can make multiple bookings with multiple guides for place views
 
 ## Object Relations With Other Domain Objects
-* **City** - <br/>
-  * Cities have reviews for different places but they are fetched from the API not from the application users
-  * Each city can have multiple guides
+* **Place** - <br/>
+  * Places have reviews but they are fetched from the API not from the application users
+  * Each place can have multiple bookings
 
 * **Booking** - <br/>
-  * Booking can be made for a visit to a city/place (by a tourist)
+  * Booking can be made for a visit to a place (by a tourist)
   * Booking (Guide) can be reviewed/rated after it has been completed i.e after the visit date
 
 * **Review/Rating** - <br/>
-  * Each city will have reviews fetched from API
+  * Each place will have reviews fetched from API
   * Reviews/Ratings will be given to the bookings (guides) after the visit date
 
 ## API Description and Use
