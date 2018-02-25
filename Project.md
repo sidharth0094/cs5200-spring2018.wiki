@@ -52,7 +52,7 @@ Tourists are the normal people who want to explore the city and would like to hi
 * **Tourist** - <br/>
   * makes a booking with a guide
   * is managed (delete users, view their bookings etc.) by the admin
-  * is reviewed by a guide
+  * is reviewed by guide
 
 ## User Relations With Domain Objects
 * **Admin** - <br/>
@@ -61,11 +61,11 @@ Tourists are the normal people who want to explore the city and would like to hi
 
 * **Guide** - <br/>
   * can sign up as an expert for places inside a city
-  * can review a tourist
+  * can create reviews (for tourists)
   * can accept a booking made by a user based on availability
 
 * **Tourist** - <br/>
-  * can review a guide
+  * can create reviews (for guides)
   * can search/browse for places in a city
   * can make multiple bookings with multiple guides for a city view
 
