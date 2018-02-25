@@ -1,6 +1,17 @@
 ## UML Diagram
 ![UML Diagram](https://lh4.googleusercontent.com/A3gqeDEub-aEY_uB5uzE06cKuENXUsy4e8oYNd8h0PKWWQ84miqwZR-oTGJIX8BVlTvqUX6rTCv8JQ=w1366-h662-rw)
 
+This is the UML diagram for the entire system:
+* The User roles have been described using generalization because all the three users have common attributes
+* Tourist and Guide relations with bookings and reviews are shown using composition because if guide gets deleted or if tourist gets deleted, there is no point of keeping their bookings or reviews (given or received)
+* An admin can add more admins therefore it is shown using self reference
+* Reviews can be given by tourist to guide or vice versa therefore an enumeration data type ```Role``` has been used
+* Tourist and City has many to many relationship which has been reified to one to many relationship
+
+
+***
+
+
 ## Admin Sequence Diagram
 ![Admin Sequence Diagram](https://lh4.googleusercontent.com/W2oERC9xLSxjHmyDO__8PqdARVI04Kor_MbDYsm6tMwaBuMdr8xtl8wgSLOihVJuHhyTqreVuv7xnw=w1366-h662-rw)
 
