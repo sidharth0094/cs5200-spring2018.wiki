@@ -39,4 +39,4 @@ Guide sequence diagram shows the sequence of actions produced by the guide and t
 ## Domain Objects and Users (Overall) Sequence Diagram
 ![Over all Sequence Diagram](https://lh4.googleusercontent.com/oShCiMD9YwxdFCdoIJL7QomLYo3c1SyiF-OrVyjXEgoMpV7_kPWMwifxjwLpZCudInAuZrgWL1NRyQ=w1366-h662-rw) <br/>
 If, you are unable to view the diagram, please click [here](https://drive.google.com/file/d/193AFLUHbyr1FHG96p4Z_piYW51Tx5IYT/view) <br/>
-This is an overall system diagram which tries to show the sequence of action and responses between all the actors and domain objects of the system. It describes all of the previously drawn diagrams in one picture.
+This is an overall system diagram which tries to show the sequence of action and responses between all the actors and domain objects of the system. It describes all of the previously drawn diagrams in one picture including the domain objects actions and calls.
