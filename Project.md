@@ -41,17 +41,16 @@ Tourists are the normal people who want to explore the city and would like to hi
 
 ## User Relations With Other Users
 * **Admin** - <br/>
-  * manages the guides (accept invitation, delete, etc.)
-  * manages the users (delete, view their bookings etc.)
-  * highest authority amongst all user roles
+  * manages the guides (accept invitation, delete guides, etc.)
+  * manages the users (delete users, view their bookings etc.)
 
 * **Guide** - <br/>
   * guides gets hired by a tourist
-  * is managed by the admin
+  * is managed (accept invitation, delete guides, etc.) by the admin
 
 * **Tourist** - <br/>
   * makes a booking with a guide
-  * is managed by the admin
+  * is managed (delete users, view their bookings etc.) by the admin
 
 ## User Relations With Domain Objects
 * **Admin** - <br/>
@@ -69,9 +68,9 @@ Tourists are the normal people who want to explore the city and would like to hi
   * can make multiple bookings with multiple guides for a city view
 
 ## Object Relations With Other Domain Objects
-* **Places** - <br/>
-  * Places have reviews but they are fetched from the API not from the application users
-  * Each place can have multiple guides
+* **City** - <br/>
+  * Cities have reviews for different places but they are fetched from the API not from the application users
+  * Each city can have multiple guides
 
 * **Booking** - <br/>
   * Booking can be made for a visit to a place by a tourist
