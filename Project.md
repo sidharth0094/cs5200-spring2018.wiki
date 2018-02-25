@@ -36,7 +36,7 @@ Tourists are the normal people who want to explore the city and would like to hi
   * **Booking** - <br/>
       A tourist can create multiple booking with multiple guides for a city and a guide can accept a booking based on the availability
 
-  * **Review** - <br/>
+  * **Review/Rating** - <br/>
       Tourists can review a guide based on the experience they had with them. Also, a guide can review a tourist based on the same concept
 
 ## User Relations With Other Users
@@ -75,12 +75,12 @@ Tourists are the normal people who want to explore the city and would like to hi
   * Each city can have multiple guides
 
 * **Booking** - <br/>
-  * Booking can be made for a visit to a place by a tourist
-  * Booking (Guide) can be reviewed after it has been completed i.e after the visit date
+  * Booking can be made for a visit to a city/place (by a tourist)
+  * Booking (Guide) can be reviewed/rated after it has been completed i.e after the visit date
 
-* **Review** - <br/>
-  * Each place in a city will have a review fetched from API
-  * Reviews will be given to the bookings (guides) after the visit date
+* **Review/Rating** - <br/>
+  * Each city will have reviews fetched from API
+  * Reviews/Ratings will be given to the bookings (guides) after the visit date
 
 ## API Description and Use
 * *[Foursquare Places API](https://developer.foursquare.com/docs/api/venues/explore)*
