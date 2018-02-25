@@ -6,7 +6,7 @@ This is the UML diagram for the entire system:
 * Tourist and Guide relations with bookings and reviews are shown using composition because if guide gets deleted or if tourist gets deleted, there is no point of keeping their bookings or reviews (given or received)
 * An admin can add more admins therefore it is shown using self reference
 * Reviews can be given by tourist to guide or vice versa therefore an enumeration data type ```Role``` has been used
-* Tourist and City has many to many relationship which has been reified to one to many relationship
+* Tourist and City has many to many relationship which has been reified to one to many relationship. This will save the city searches made by a particular tourist to keep a track of which cities are getting more attention which will eventually lead to accepting more requests from the guides from those cities
 * Any user needs an email, password, first name and last name to register. Apart from this, guides need to mention their tour price that can be updated later and a city they would like to be the guide for.
 * A booking will have date the booking request was made, date for the tour guide, place id (which is collected from the API call) and an accepted column which gets true if request is accepted.
 * There might be a case when some more attributes are required to be added to any of the objects or the users but currently the above mentioned fulfill the needs of the project.
