@@ -45,7 +45,7 @@ Tourists are the normal people who want to explore the city and would like to hi
   * manages the users (delete users, view their bookings etc.)
 
 * **Guide** - <br/>
-  * guides gets hired by a tourist
+  * guides get booked by a tourist
   * is managed (accept invitation, delete guides, etc.) by the admin
 
 * **Tourist** - <br/>
