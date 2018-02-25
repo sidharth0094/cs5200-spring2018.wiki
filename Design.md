@@ -26,7 +26,12 @@ Tourist & System-API sequence diagram provides the sequence of actions induced b
  
 ## Guide Sequence Diagram
 ![Guide Sequence Diagram](https://lh3.googleusercontent.com/VvcyrF_Ri2f_U1otVmK-iqcdmrB_Z6LbEpz87AsZhPo2ygyho1pWrLC5YfM0eaFAf_QjUM5IiMXg6w=w1366-h662-rw)
-Guide sequence 
+Guide sequence diagram shows the sequence of actions produced by the guide and the response by the other actors and the system
+* Guide needs to register to the system before actually getting started working as a guide
+* If rejected by the admin, guide can apply again.
+* Once approved by the admin, guide will be shown in the search results for all the places of the city they selected to be the guide for. They can only be a guide for one city at a time.
+* Once, tourist makes a booking request, it will be shown in the dashboard of the guide. Guide can approve or reject the request based on the availability. Once approved, tourist and guide both are notified by the system
+* After the tour is completed, guides can review the tourists based on their experience with them
 
 ## Domain Objects and Users (Overall) Sequence Diagram
 ![Over all Sequence Diagram](https://lh4.googleusercontent.com/oShCiMD9YwxdFCdoIJL7QomLYo3c1SyiF-OrVyjXEgoMpV7_kPWMwifxjwLpZCudInAuZrgWL1NRyQ=w1366-h662-rw)
