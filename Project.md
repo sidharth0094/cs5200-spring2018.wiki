@@ -43,6 +43,7 @@ Tourists are the normal people who want to explore the city and would like to hi
 * **Admin** - <br/>
   * manages the guides (accept invitation, delete guides, etc.)
   * manages the tourists (delete tourists, view their bookings etc.)
+  * admin can add more admins
 
 * **Guide** - <br/>
   * guides get booked by a tourist
