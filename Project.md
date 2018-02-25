@@ -42,7 +42,7 @@ Tourists are the normal people who want to explore the city and would like to hi
 ## User Relations With Other Users
 * **Admin** - <br/>
   * manages the guides (accept invitation, delete guides, etc.)
-  * manages the users (delete users, view their bookings etc.)
+  * manages the tourists (delete tourists, view their bookings etc.)
 
 * **Guide** - <br/>
   * guides get booked by a tourist
